@@ -27,7 +27,7 @@ Google's use of this data is described in [How Google uses information from site
 
 ## Usage and crash data (Google Firebase)
 
-From version 2.0, Grub uses Google Firebase Analytics and Firebase Crashlytics to understand how the game is used and to fix crashes. They collect app usage (for example, that the app was opened, Grub was fed for the first time, or an optional ad was watched), crash reports and diagnostic data, device model and operating system version, and an app-instance identifier created by Firebase. This data is not linked to your identity, is not used for advertising or tracking, and does not include the advertising identifier (IDFA). See [Privacy and Security in Firebase](https://firebase.google.com/support/privacy).
+From version 2.0, Grub uses Google Firebase Analytics and Firebase Crashlytics to understand how the game is used and to fix crashes. They collect app usage (for example, that the app was opened, Grub was fed for the first time, or an optional ad was watched), crash reports and diagnostic data, device model and operating system version, an app-instance identifier created by Firebase, the device's vendor identifier (IDFV, which is specific to our apps), and approximate location derived from your IP address. This data is not linked to your identity, is not used for advertising or tracking, and does not include the advertising identifier (IDFA). See [Privacy and Security in Firebase](https://firebase.google.com/support/privacy).
 
 ## Your choices
 
